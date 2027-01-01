@@ -169,8 +169,6 @@ class Bada3Aircraft(BADA3):
         self.PTF = PTF(self)
 
     def __str__(self):
-        return (
-            st.write(f"(BADA3, AC_name: {self.acName}, ")
-            st.write(f"searched_AC_name: {self.SearchedACName}, ")
-            st.write(f"model_ICAO: {self.ICAO}, ID: {id(self.AC)})")
-        )
+        st.write(f"(BADA3, AC_name: {self.acName}, ")
+        st.write(f"searched_AC_name: {self.SearchedACName}, ")
+        st.write(f"model_ICAO: {self.ICAO}, ID: {id(self.AC)})")
