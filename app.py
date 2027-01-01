@@ -1,6 +1,7 @@
 """BADA3 aircraft model container."""
 
 import os
+import streamlit as st
 
 from pyBADA import configuration
 from pyBADA.aircraft import BadaFamily
@@ -169,7 +170,7 @@ class Bada3Aircraft(BADA3):
 
     def __str__(self):
         return (
-            f"(BADA3, AC_name: {self.acName}, "
-            f"searched_AC_name: {self.SearchedACName}, "
-            f"model_ICAO: {self.ICAO}, ID: {id(self.AC)})"
+            st.write(f"(BADA3, AC_name: {self.acName}, ")
+            st.write(f"searched_AC_name: {self.SearchedACName}, ")
+            st.write(f"model_ICAO: {self.ICAO}, ID: {id(self.AC)})")
         )
